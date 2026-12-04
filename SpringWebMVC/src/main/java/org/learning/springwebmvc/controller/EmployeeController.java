@@ -1,5 +1,6 @@
 package org.learning.springwebmvc.controller;
 
+import jakarta.validation.Valid;
 import org.learning.springwebmvc.dto.EmployeeDTO;
 import org.learning.springwebmvc.entities.EmployeeEntity;
 import org.learning.springwebmvc.repositories.EmployeeRepo;
@@ -73,7 +74,7 @@ public class EmployeeController {
 //    }
 
     @PostMapping
-    public EmployeeDTO createNewEmployee(@RequestBody EmployeeDTO inputEmployee) {
+    public EmployeeDTO createNewEmployee(@RequestBody @Valid  EmployeeDTO inputEmployee) {
         return employeeService.createNewEmployee(inputEmployee);
     }
 
