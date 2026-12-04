@@ -6,6 +6,7 @@ import org.learning.springwebmvc.Configuration.EmployeeRoleValidationAnnotation;
 
 import java.time.LocalDate;
 
+
 public class EmployeeDTO {
 
 
@@ -38,7 +39,7 @@ public class EmployeeDTO {
     public EmployeeDTO() {
     }
 
-    public EmployeeDTO(Long id, String name, String email, Integer age, LocalDate dateOfJoining, Boolean isActive, String role,Integer salary) {
+    public EmployeeDTO(Long id, String name, String email, Integer age, LocalDate dateOfJoining, Boolean isActive, String role, Integer salary) {
         this.id = id;
         this.name = name;
         this.email = email;
@@ -97,12 +98,20 @@ public class EmployeeDTO {
         isActive = active;
     }
 
-    public String getRole() {return role;}
+    public String getRole() {
+        return role;
+    }
 
-    public void setRole(String role) {this.role = role;}
+    public void setRole(String role) {
+        this.role = role;
+    }
 
-    public Integer getSalary() {return salary;}
+    public Integer getSalary() {
+        return salary;
+    }
 
-    public void setSalary(Integer salary) {this.salary = salary;}
+    public void setSalary(Integer salary) {
+        this.salary = salary;
+    }
 
 }

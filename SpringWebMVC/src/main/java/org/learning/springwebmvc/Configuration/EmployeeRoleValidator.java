@@ -5,7 +5,7 @@ import jakarta.validation.ConstraintValidatorContext;
 
 import java.util.List;
 
-public class EmployeeRoleValidator implements ConstraintValidator<EmployeeRoleValidationAnnotation,String>implements  {
+public class EmployeeRoleValidator implements ConstraintValidator<EmployeeRoleValidationAnnotation,String>  {
 
     @Override
     public boolean isValid(String inputRole, ConstraintValidatorContext context) {
