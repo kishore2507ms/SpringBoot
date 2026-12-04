@@ -1,10 +1,10 @@
 package org.learning.springwebmvc.controller;
 
 import org.learning.springwebmvc.dto.EmployeeDTO;
+
 import org.springframework.web.bind.annotation.*;
 
 import java.time.LocalDate;
-import java.util.List;
 
 @RestController
 @RequestMapping("/api") // default for all urls
@@ -13,15 +13,6 @@ public class EmployeeController {
 
     // GET MAPPING
     //PathVariable and RequestParam are the dynamic url methods
-
-
-    @GetMapping("/employees/{employeeId}") //  employees/1
-    public EmployeeDTO getEmployeeById1(@PathVariable(name ="employeeId") Long id) {
-
-        return new EmployeeDTO(id,"Kishore","hel@gmail.com",27, LocalDate.of(2027,02,01),true);
-
-    }
-
 
 
     @GetMapping("/employees/{employeeId}") //  employees/1
@@ -36,18 +27,10 @@ public class EmployeeController {
             Use the path variable when the parameter is essential part of the url path that identifies a resource
     * */
 
-   @GetMapping("/employees") // employees?age=12
-    public String getEmployees(@RequestParam Integer age) {
-
-       return "Hi age"+age;
-
-   }
-
-    @GetMapping("/employees") // employees?age=12&sortBy=age
-    public String getEmployees1(@RequestParam (name = "inputAge")Integer age,
-                                @RequestParam(required = false) String sortBy) {
-
-        return "Hi age"+age+sortBy;
+    @GetMapping("/employees") // employees?inputAge=12&sortBy=age
+    public String getEmployees(@RequestParam(name = "inputAge", required = false) Integer age,
+                               @RequestParam(required = false) String sortBy) {
+        return "Hi age" + age + sortBy;
 
     }
 
