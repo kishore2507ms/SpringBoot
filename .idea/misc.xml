@@ -5,6 +5,7 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/SpringWebMVC/pom.xml" />
+        <option value="$PROJECT_DIR$/DataJpaModule/pom.xml" />
       </list>
     </option>
   </component>
