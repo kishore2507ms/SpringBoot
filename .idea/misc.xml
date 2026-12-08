@@ -6,6 +6,7 @@
       <list>
         <option value="$PROJECT_DIR$/SpringWebMVC/pom.xml" />
         <option value="$PROJECT_DIR$/DataJpaModule/pom.xml" />
+        <option value="$PROJECT_DIR$/SpringSecEx/pom.xml" />
       </list>
     </option>
   </component>
